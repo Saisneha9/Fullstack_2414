@@ -1,0 +1,55 @@
+
+/* 1. Element Selector */
+p {
+    color: darkblue;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}
+
+/* 2. ID Selector */
+#unique {
+    background-color: lightyellow;
+    border: 2px solid orange;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+/* 3. Class Selector */
+.highlight {
+    color: green;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* 4. Attribute Selector */
+a[href*="http"] {
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 5. Pseudo-class */
+a:hover {
+    color: purple;
+    text-decoration: underline;
+    background-color: lightgray;
+}
+
+/* 6. Pseudo-element */
+p::first-letter {
+    color: red;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* 7. nth-child(even) */
+li:nth-child(even) {
+    background-color: lightblue;
+    padding: 8px;
+}
+
+/* 8. Before Pseudo-element */
+h2::before {
+    content: "#";
+    color: orange;
+}
